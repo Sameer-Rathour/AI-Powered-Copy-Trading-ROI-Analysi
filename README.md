@@ -1,1 +1,1 @@
-# AI-Powered-Copy-Trading-ROI-Analysi
+# AI-Powered-Copy-Trading-ROI-Analysis
